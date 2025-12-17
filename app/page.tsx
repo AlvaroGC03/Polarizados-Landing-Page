@@ -1,20 +1,21 @@
+'use client'
 
-import { Box, Heading, Text, Button, Center } from '@chakra-ui/react'
+import Navbar from '@/components/Navbar' 
+import Hero from '@/components/Hero'
+import { Box, useDisclosure } from '@chakra-ui/react'
+import Features from '@/components/Features'
+import Pricing from '@/components/Pricing'
+import ContactModal from '@/components/ContactModal'
 
 export default function Home() {
+  const {open, onOpen, onClose} = useDisclosure()
   return (
-    <Box bg="gray.100" minH="100vh" p={5}>
-      <Center flexDirection="column" gap={4}>
-        <Heading as="h1" size="2xl" color="teal.500">
-          ShinGoOn
-        </Heading>
-        <Text fontSize="xl" color="black">
-          Protege tu auto del sol y aumenta tu seguridad.
-        </Text>
-        <Button colorPalette="orange" size="lg">
-          Agendar Cita
-        </Button>
-      </Center>
+    <Box>
+      <Navbar onOpenModal={onOpen}/>
+      <Hero onOpenModal={onOpen}/>
+      <Features />
+      <Pricing onOpenModal={onOpen}/>
+      <ContactModal isOpen={open} onClose={onClose} />
     </Box>
   )
 }
