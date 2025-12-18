@@ -7,6 +7,14 @@ interface HeroProps {
 }
 
 export default function Hero( {onOpenModal}: HeroProps ) {
+
+  const scrollToCatalog = () => {
+    const section = document.getElementById('catalogo')
+    if (section) {
+      section.scrollIntoView({ behavior: 'smooth' })
+    }
+  }
+  
   return (
     <Flex
       w={'full'}
@@ -71,6 +79,7 @@ export default function Hero( {onOpenModal}: HeroProps ) {
               Agendar Cita
             </Button>
             <Button
+              onClick={scrollToCatalog}
               size="lg"
               variant="outline"
               color="white"

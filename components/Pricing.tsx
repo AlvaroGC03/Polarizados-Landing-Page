@@ -10,21 +10,21 @@ interface PricingProps {
 export default function Pricing( {onOpenModal}: PricingProps ) {
   const plans = [
     {
-      name: 'Plan 1',
+      name: 'Paquete 1',
       price: '$1,200',
       description: 'Lorem ipsum dolor sit, amet consectetur adipisicing elit. Id qui incidunt vero magni illo repellendus praesentium, atque ut aspernatur sequi illum excepturi! Cum voluptatibus ullam adipisci sequi laudantium porro quia?',
       features: ['Beneficio','Beneficio','Beneficio','Beneficio'],
       popular: false
     },
     {
-      name: 'Plan 2',
+      name: 'Paquete 2',
       price: '$2,500',
       description: 'Lorem ipsum dolor sit, amet consectetur adipisicing elit. Id qui incidunt vero magni illo repellendus praesentium, atque ut aspernatur sequi illum excepturi! Cum voluptatibus ullam adipisci sequi laudantium porro quia?',
       features: ['Beneficio','Beneficio','Beneficio','Beneficio','Beneficio'],
-      popular: true // Este destacará
+      popular: true 
     },
     {
-      name: 'Plan 3',
+      name: 'Paquete 3',
       price: '$4,500',
       description: 'Lorem ipsum dolor sit, amet consectetur adipisicing elit. Id qui incidunt vero magni illo repellendus praesentium, atque ut aspernatur sequi illum excepturi! Cum voluptatibus ullam adipisci sequi laudantium porro quia?',
       features: ['Beneficio','Beneficio','Beneficio','Beneficio','Beneficio'],
