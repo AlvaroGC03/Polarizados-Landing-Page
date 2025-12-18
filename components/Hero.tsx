@@ -26,7 +26,6 @@ export default function Hero( {onOpenModal}: HeroProps ) {
       justify="center"
       position="relative"
     >
-      {/* Overlay Oscuro */}
       <Box 
         position="absolute" 
         top={0} 
@@ -37,7 +36,6 @@ export default function Hero( {onOpenModal}: HeroProps ) {
         zIndex={1} 
       />
 
-      {/* Contenido */}
       <VStack
         w={'full'}
         maxW="4xl"

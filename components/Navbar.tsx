@@ -29,7 +29,6 @@ export default function Navbar( {onOpenModal}: NavbarProps ) {
         align={'center'}
         justify={'space-between'}
       >
-        {/* Botón Hamburguesa (Móvil) */}
         <Flex display={{ base: 'flex', md: 'none' }}>
           <IconButton
             onClick={onToggle}
@@ -40,7 +39,6 @@ export default function Navbar( {onOpenModal}: NavbarProps ) {
           </IconButton>
         </Flex>
 
-        {/* LOGO */}
         <Flex flex={{ base: 1 }} justify={{ base: 'center', md: 'start' }} align="center">
           <Text
             fontFamily={'heading'}
@@ -52,7 +50,6 @@ export default function Navbar( {onOpenModal}: NavbarProps ) {
             POLARIZADOS <Text as="span" color="blue.400">GUIA</Text>
           </Text>
 
-          {/* Menú de Escritorio */}
           <Flex display={{ base: 'none', md: 'flex' }} ml={10}>
              <HStack gap={6}>
                 {NAV_ITEMS.map((item) => (
@@ -64,7 +61,6 @@ export default function Navbar( {onOpenModal}: NavbarProps ) {
           </Flex>
         </Flex>
 
-        {/* Botón Cotizar */}
         <Stack
           flex={{ base: 1, md: 0 }}
           justify={'flex-end'}
@@ -88,7 +84,6 @@ export default function Navbar( {onOpenModal}: NavbarProps ) {
         </Stack>
       </Flex>
 
-      {/* Menú para Móvil */}
       {open && (
         <Box pb={4} display={{ md: 'none' }} bg="blackAlpha.900">
           <Stack as={'nav'} gap={4} p={4}>

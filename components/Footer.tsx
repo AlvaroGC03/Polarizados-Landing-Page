@@ -4,7 +4,6 @@ import { Box, Flex, Separator, Stack, Text, HStack, Icon, Link, IconButton, Simp
 import { IoMailSharp, IoLogoWhatsapp } from "react-icons/io5";
 import { FaInstagram, FaTwitter, FaYoutube, FaFacebook } from 'react-icons/fa'
 
-// Un pequeño componente auxiliar para los títulos de las columnas (DRY)
 const ListHeader = ({ children }: { children: React.ReactNode }) => {
   return (
     <Text fontWeight={'bold'} fontSize={'lg'} mb={2} color={'white'}>
@@ -86,13 +85,12 @@ export default function Footer() {
 
       <Box px={4} py={10}>
         <SimpleGrid 
-            columns={{ base: 1, sm: 2, md: 4 }} // 1 columna en cel, 2 en tablet, 4 en PC
+            columns={{ base: 1, sm: 2, md: 4 }}
             gap={8} 
             maxW="7xl" 
             mx="auto"
-            textAlign={{ base: "center", md: "left" }} // Centrado en móvil, izquierda en PC
+            textAlign={{ base: "center", md: "left" }}
         >
-            {/* Columna 1 */}
             <Stack align={{ base: "center", md: "flex-start" }}>
                 <ListHeader>Servicios</ListHeader>
                 <Link href={'#'} _hover={{ color: 'blue.400' }}>Enlace</Link>
@@ -100,7 +98,6 @@ export default function Footer() {
                 <Link href={'#'} _hover={{ color: 'blue.400' }}>Enlace</Link>
             </Stack>
 
-            {/* Columna 2 */}
             <Stack align={{ base: "center", md: "flex-start" }}>
                 <ListHeader>Empresa</ListHeader>
                 <Link href={'#'} _hover={{ color: 'blue.400' }}>Enlace</Link>
@@ -108,7 +105,6 @@ export default function Footer() {
                 <Link href={'#'} _hover={{ color: 'blue.400' }}>Enlace</Link>
             </Stack>
 
-            {/* Columna 3 */}
             <Stack align={{ base: "center", md: "flex-start" }}>
                 <ListHeader>Soporte</ListHeader>
                 <Link href={'#'} _hover={{ color: 'blue.400' }}>Enlace</Link>
@@ -116,7 +112,6 @@ export default function Footer() {
                 <Link href={'#'} _hover={{ color: 'blue.400' }}>Enlace</Link>
             </Stack>
 
-            {/* Columna 4: Legal / Copyright */}
             <Stack align={{ base: "center", md: "flex-start" }}>
                 <ListHeader>Legal</ListHeader>
                 <Link href={'#'} _hover={{ color: 'blue.400' }}>Enlace</Link>

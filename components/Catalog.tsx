@@ -2,7 +2,6 @@
 
 import { Box, Container, SimpleGrid, Text, Stack, Badge, Image, Flex } from '@chakra-ui/react'
 
-// Datos simulados (En un futuro podrían venir de una base de datos)
 const projects = [
   {
     id: 1,
